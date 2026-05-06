@@ -1,0 +1,97 @@
+﻿using Microsoft.Playwright;
+using Microsoft.VisualStudio.TestTools.UnitTesting;
+using System.Diagnostics;
+using System.IO;
+using System.Runtime.InteropServices;
+using System.Threading.Tasks;
+
+namespace DemoTestApp
+{
+    [TestClass]
+    public sealed class Test1
+    {
+        // Ensures Playwright browsers are installed before any tests run.
+        [AssemblyInitialize]
+        public static void AssemblyInit(TestContext context)
+        {
+            // Determine the path to the generated Playwright install script next to the test binaries.
+            var assemblyDir = Path.GetDirectoryName(typeof(Test1).Assembly.Location)!;
+            // The script is generated per TargetFramework, e.g., bin/Debug/netX/playwright.ps1
+            var scriptPath = Path.Combine(assemblyDir, "playwright.ps1");
+
+            if (File.Exists(scriptPath))
+            {
+                // Use PowerShell on Windows; use pwsh if available, otherwise fall back to powershell.
+                var isWindows = RuntimeInformation.IsOSPlatform(OSPlatform.Windows);
+                var shell = isWindows ? "pwsh" : "pwsh"; // pwsh works cross-platform
+
+                var psi = new ProcessStartInfo
+                {
+                    FileName = shell,
+                    Arguments = $"\"{scriptPath}\" install",
+                    UseShellExecute = false,
+                    RedirectStandardOutput = true,
+                    RedirectStandardError = true,
+                    CreateNoWindow = true,
+                };
+
+                using var proc = Process.Start(psi);
+                proc!.WaitForExit();
+
+                if (proc.ExitCode != 0)
+                {
+                    var err = proc.StandardError.ReadToEnd();
+                    Assert.Inconclusive($"Playwright browsers failed to install. ExitCode: {proc.ExitCode}. Error: {err}");
+                }
+            }
+            else
+            {
+                // Fallback to CLI if the script is missing (e.g., some CI/builds).
+                var psi = new ProcessStartInfo
+                {
+                    FileName = "playwright",
+                    Arguments = "install",
+                    UseShellExecute = false,
+                    RedirectStandardOutput = true,
+                    RedirectStandardError = true,
+                    CreateNoWindow = true,
+                };
+
+                try
+                {
+                    using var proc = Process.Start(psi);
+                    proc!.WaitForExit();
+                    if (proc.ExitCode != 0)
+                    {
+                        var err = proc.StandardError.ReadToEnd();
+                        Assert.Inconclusive($"Playwright CLI install failed. ExitCode: {proc.ExitCode}. Error: {err}");
+                    }
+                }
+                catch
+                {
+                    Assert.Inconclusive("Playwright install script/CLI not found. Please ensure Microsoft.Playwright is restored and browsers are installed.");
+                }
+            }
+        }
+
+        [TestMethod]
+        public async Task Home_ShouldContain_HellowWorld()
+        {
+            using var playwright = await Playwright.CreateAsync();
+            await using var browser = await playwright.Chromium.LaunchAsync(new BrowserTypeLaunchOptions
+            {
+                Headless = true
+            });
+
+            var context = await browser.NewContextAsync();
+            var page = await context.NewPageAsync();
+
+            // Adjust the URL/port if your app runs on a different address
+            await page.GotoAsync("http://localhost:5000/");
+
+            // Assert the page contains the expected text
+            var locator = page.GetByText("HellowWorld", new() { Exact = false });
+            Assert.IsTrue(await locator.IsVisibleAsync(), "Expected text 'HellowWorld' was not found on Home page.");
+        }
+    }
+}

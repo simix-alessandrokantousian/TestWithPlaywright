@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../../tests/DemoTestApp/DemoTestApp.csproj" Id="9fc3dfe5-10c3-41e0-9757-5c57db86a7e9" />
+  <Project Path="DemoApp/DemoApp.csproj" />
+</Solution>

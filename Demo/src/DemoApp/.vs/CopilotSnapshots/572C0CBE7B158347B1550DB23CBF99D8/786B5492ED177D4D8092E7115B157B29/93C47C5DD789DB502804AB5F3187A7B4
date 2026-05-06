@@ -1,0 +1,84 @@
+﻿using Microsoft.Playwright;
+using System.Diagnostics;
+using System.Net.Sockets;
+
+namespace DemoTestApp;
+
+[TestClass]
+public class Test1 {
+    private const string Host = "localhost";
+    private const int HttpPort = 5166;
+    private static Process? _appProcess;
+
+    [ClassInitialize]
+    public static void ClassInitialize(TestContext _)
+    {
+        var projectPath = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "src", "DemoApp", "DemoApp", "DemoApp.csproj"));
+        var startInfo = new ProcessStartInfo
+        {
+            FileName = "dotnet",
+            Arguments = $"run --project \"{projectPath}\"",
+            UseShellExecute = false,
+            RedirectStandardOutput = true,
+            RedirectStandardError = true,
+            Environment = { ["ASPNETCORE_ENVIRONMENT"] = "Development", ["ASPNETCORE_URLS"] = $"http://{Host}:{HttpPort}" }
+        };
+        _appProcess = Process.Start(startInfo);
+
+        WaitForPort(Host, HttpPort, TimeSpan.FromSeconds(30));
+    }
+
+    [ClassCleanup]
+    public static void ClassCleanup()
+    {
+        try { _appProcess?.Kill(true); } catch { }
+        _appProcess?.Dispose();
+        _appProcess = null;
+    }
+
+    private static void WaitForPort(string host, int port, TimeSpan timeout)
+    {
+        var expiry = DateTime.UtcNow + timeout;
+        while (DateTime.UtcNow < expiry)
+        {
+            using var client = new TcpClient();
+            try
+            {
+                var task = client.ConnectAsync(host, port);
+                if (task.Wait(TimeSpan.FromMilliseconds(500)) && client.Connected)
+                {
+                    return;
+                }
+            }
+            catch { }
+            Thread.Sleep(300);
+        }
+        throw new TimeoutException($"App did not start listening on {host}:{port} within {timeout}.");
+    }
+
+    [TestMethod]
+    public async Task Access_Panel_Page()
+    {
+        var playwright = await Microsoft.Playwright.Playwright.CreateAsync();
+        var browser = await playwright.Chromium.LaunchAsync(new() {
+            Headless = false,
+            SlowMo = 50
+        });
+
+        var context = await browser.NewContextAsync(new BrowserNewContextOptions {
+            ViewportSize = new ViewportSize { Width = 1920, Height = 1080 },
+            ScreenSize = new ScreenSize { Width = 1920, Height = 1080 }
+        });
+                //Act
+        var page = await context.NewPageAsync();
+        await page.GotoAsync($"http://{Host}:{HttpPort}");
+        await page.WaitForLoadStateAsync(LoadState.NetworkIdle);
+
+
+        var element = await page.QuerySelectorAsync("h1");
+        Assert.IsNotNull(element, "O elemento <h1> não foi encontrado.");
+
+        var textContent = await element.InnerTextAsync();
+        Assert.AreEqual("HelloWorld", textContent.Trim());
+    }
+}
