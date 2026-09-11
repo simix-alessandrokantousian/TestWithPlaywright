@@ -123,10 +123,10 @@ This approach helps avoid repeatedly starting the browser for every test and can
 
 | Technology | Version | Purpose |
 |---|---|---|
-| .NET | 6.0+ | Application framework |
+| .NET | 10 | Application framework |
 | Playwright | Latest | Browser automation library |
 | Visual Studio | 2022+ | Development environment |
-| xUnit / NUnit | Latest | Testing framework |
+| xUnit / MSTest | Latest | Testing framework |
 
 ---
 
