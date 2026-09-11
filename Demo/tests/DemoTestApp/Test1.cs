@@ -1,32 +1,81 @@
-﻿using Microsoft.Playwright;
-using Microsoft.Playwright.MSTest;
+﻿using DemoTestApp;
+using Microsoft.Playwright;
 
-namespace DemoTestApp;
+namespace DemoAppMSTest;
 
 [TestClass]
 public class Test1 {
+    private readonly DemoAppMSTestWebApplicationFactory _factory;
+    private IPlaywright _playwright;
+    private IBrowser _browser;
+    public IPage Page { get; private set; }
 
-    [TestMethod]
-    public async Task Access_Panel_Page()
-    {
-        var playwright = await Microsoft.Playwright.Playwright.CreateAsync();
-        var browser = await playwright.Chromium.LaunchAsync(new() {
+    public Test1() {
+        _factory = new DemoAppMSTestWebApplicationFactory();
+    }
+
+    [TestInitialize]
+    public void TestInitialize() {
+        try {
+            InitializeAsync().GetAwaiter().GetResult();
+        } catch (Exception ex) {
+            System.Diagnostics.Debug.WriteLine($"Erro em InitializeAsync: {ex}");
+            throw;
+        }
+    }
+
+    private async Task InitializeAsync() {
+        System.Diagnostics.Debug.WriteLine("InitializeAsync iniciado");
+
+        var serverAddress = _factory.ServerAddress;
+        System.Diagnostics.Debug.WriteLine($"Factory inicializada. ServerAddress: {serverAddress}");
+
+        await Task.Delay(500);
+
+        _playwright = await Playwright.CreateAsync();
+        System.Diagnostics.Debug.WriteLine("Playwright criado");
+
+        _browser = await _playwright.Chromium.LaunchAsync(new BrowserTypeLaunchOptions {
             Headless = false,
             SlowMo = 50
         });
+        System.Diagnostics.Debug.WriteLine("Browser lançado");
 
-        var context = await browser.NewContextAsync(new BrowserNewContextOptions {
-            ViewportSize = new ViewportSize { Width = 1920, Height = 1080 },
-            ScreenSize = new ScreenSize { Width = 1920, Height = 1080 }
+        var context = await _browser.NewContextAsync(new BrowserNewContextOptions {
+            ViewportSize = new ViewportSize { Width = 1920, Height = 1080 }
         });
-                //Act
-        var page = await context.NewPageAsync();
-        await page.GotoAsync($"https://localhost:7119");
-        await page.WaitForLoadStateAsync(LoadState.NetworkIdle);
+        System.Diagnostics.Debug.WriteLine("Context criado");
 
+        Page = await context.NewPageAsync();
+        System.Diagnostics.Debug.WriteLine($"Page criada: {Page != null}");
+    }
 
-        var element = await page.QuerySelectorAsync("h1");
-        Assert.IsNotNull(element, "O elemento <h1> não foi encontrado.");
+    [TestCleanup]
+    public void TestCleanup() {
+        TestCleanupAsync().GetAwaiter().GetResult();
+    }
+
+    private async Task TestCleanupAsync() {
+        if (Page != null) {
+            await Page.CloseAsync();
+        }
+        if (_browser != null) {
+            await _browser.CloseAsync();
+        }
+        _playwright?.Dispose();
+        _factory?.Dispose();
+    }
+
+    [TestMethod]
+    public async Task Access_Panel_Page() {
+        System.Diagnostics.Debug.WriteLine($"Page null? {Page == null}");
+        System.Diagnostics.Debug.WriteLine($"ServerAddress: {_factory.ServerAddress}");
+
+        await Page.GotoAsync($"{_factory.ServerAddress}");
+        await Page.WaitForLoadStateAsync(LoadState.NetworkIdle);
+
+        var element = await Page.QuerySelectorAsync("h1");
+        Assert.IsNotNull(element);
 
         var textContent = await element.InnerTextAsync();
         Assert.AreEqual("HelloWorld", textContent.Trim());

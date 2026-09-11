@@ -6,15 +6,34 @@
       "AbsoluteMoniker": "D:0:0:{9FC3DFE5-10C3-41E0-9757-5C57DB86A7E9}|..\\..\\tests\\DemoTestApp\\DemoTestApp.csproj|c:\\users\\alessandro\\onedrive - diret\u00F3rio padr\u00E3o\\\u00E1rea de trabalho\\demo\\tests\\demotestapp\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9FC3DFE5-10C3-41E0-9757-5C57DB86A7E9}|..\\..\\tests\\DemoTestApp\\DemoTestApp.csproj|c:\\users\\alessandro\\onedrive - diret\u00F3rio padr\u00E3o\\\u00E1rea de trabalho\\demo\\tests\\demotestapp\\demotestapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+      "AbsoluteMoniker": "D:0:0:{9FC3DFE5-10C3-41E0-9757-5C57DB86A7E9}|..\\..\\tests\\DemoTestApp\\DemoAppMSTest.csproj|c:\\users\\alessandro\\onedrive - diret\u00F3rio padr\u00E3o\\\u00E1rea de trabalho\\demo\\tests\\demotestapp\\demoappmstestwebapplicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9ED4F47D-157C-2A60-1689-ADD58DB0890D}|DemoApp\\DemoApp.csproj|c:\\users\\alessandro\\onedrive - diret\u00F3rio padr\u00E3o\\\u00E1rea de trabalho\\demo\\src\\demoapp\\demoapp\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{9ED4F47D-157C-2A60-1689-ADD58DB0890D}|DemoApp\\DemoApp.csproj|solutionrelative:demoapp\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{B157441F-739D-4B60-9AF0-4B1FE6724237}|DemoAppXUnitTest\\DemoAppXUnitTest.csproj|c:\\users\\alessandro\\onedrive - diret\u00F3rio padr\u00E3o\\\u00E1rea de trabalho\\demo\\src\\demoapp\\demoappxunittest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B157441F-739D-4B60-9AF0-4B1FE6724237}|DemoAppXUnitTest\\DemoAppXUnitTest.csproj|solutionrelative:demoappxunittest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FC3DFE5-10C3-41E0-9757-5C57DB86A7E9}|..\\..\\tests\\DemoTestApp\\DemoAppMSTest.csproj|c:\\users\\alessandro\\onedrive - diret\u00F3rio padr\u00E3o\\\u00E1rea de trabalho\\demo\\tests\\demotestapp\\demoappmstest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B157441F-739D-4B60-9AF0-4B1FE6724237}|DemoAppXUnitTest\\DemoAppXUnitTest.csproj|c:\\users\\alessandro\\onedrive - diret\u00F3rio padr\u00E3o\\\u00E1rea de trabalho\\demo\\src\\demoapp\\demoappxunittest\\demoappxunittestwebapplicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B157441F-739D-4B60-9AF0-4B1FE6724237}|DemoAppXUnitTest\\DemoAppXUnitTest.csproj|solutionrelative:demoappxunittest\\demoappxunittestwebapplicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B157441F-739D-4B60-9AF0-4B1FE6724237}|DemoAppXUnitTest\\DemoAppXUnitTest.csproj|c:\\users\\alessandro\\onedrive - diret\u00F3rio padr\u00E3o\\\u00E1rea de trabalho\\demo\\src\\demoapp\\demoappxunittest\\demoappxunittest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B157441F-739D-4B60-9AF0-4B1FE6724237}|DemoAppXUnitTest\\DemoAppXUnitTest.csproj|solutionrelative:demoappxunittest\\demoappxunittest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ED4F47D-157C-2A60-1689-ADD58DB0890D}|DemoApp\\DemoApp.csproj|c:\\users\\alessandro\\onedrive - diret\u00F3rio padr\u00E3o\\\u00E1rea de trabalho\\demo\\src\\demoapp\\demoapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ED4F47D-157C-2A60-1689-ADD58DB0890D}|DemoApp\\DemoApp.csproj|solutionrelative:demoapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9ED4F47D-157C-2A60-1689-ADD58DB0890D}|DemoApp\\DemoApp.csproj|c:\\users\\alessandro\\onedrive - diret\u00F3rio padr\u00E3o\\\u00E1rea de trabalho\\demo\\src\\demoapp\\demoapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{9ED4F47D-157C-2A60-1689-ADD58DB0890D}|DemoApp\\DemoApp.csproj|solutionrelative:demoapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ED4F47D-157C-2A60-1689-ADD58DB0890D}|DemoApp\\DemoApp.csproj|c:\\users\\alessandro\\onedrive - diret\u00F3rio padr\u00E3o\\\u00E1rea de trabalho\\demo\\src\\demoapp\\demoapp\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9ED4F47D-157C-2A60-1689-ADD58DB0890D}|DemoApp\\DemoApp.csproj|solutionrelative:demoapp\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,7 +43,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -32,13 +51,77 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DemoAppXUnitTest",
+              "DocumentMoniker": "C:\\Users\\alessandro\\OneDrive - Diret\u00F3rio Padr\u00E3o\\\u00C1rea de Trabalho\\Demo\\src\\DemoApp\\DemoAppXUnitTest\\DemoAppXUnitTest.csproj",
+              "RelativeDocumentMoniker": "DemoAppXUnitTest\\DemoAppXUnitTest.csproj",
+              "ToolTip": "C:\\Users\\alessandro\\OneDrive - Diret\u00F3rio Padr\u00E3o\\\u00C1rea de Trabalho\\Demo\\src\\DemoApp\\DemoAppXUnitTest\\DemoAppXUnitTest.csproj",
+              "RelativeToolTip": "DemoAppXUnitTest\\DemoAppXUnitTest.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-24T22:05:42.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DemoAppXUnitTestWebApplicationFactory.cs",
+              "DocumentMoniker": "C:\\Users\\alessandro\\OneDrive - Diret\u00F3rio Padr\u00E3o\\\u00C1rea de Trabalho\\Demo\\src\\DemoApp\\DemoAppXUnitTest\\DemoAppXUnitTestWebApplicationFactory.cs",
+              "RelativeDocumentMoniker": "DemoAppXUnitTest\\DemoAppXUnitTestWebApplicationFactory.cs",
+              "ToolTip": "C:\\Users\\alessandro\\OneDrive - Diret\u00F3rio Padr\u00E3o\\\u00C1rea de Trabalho\\Demo\\src\\DemoApp\\DemoAppXUnitTest\\DemoAppXUnitTestWebApplicationFactory.cs",
+              "RelativeToolTip": "DemoAppXUnitTest\\DemoAppXUnitTestWebApplicationFactory.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T21:25:58.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\alessandro\\OneDrive - Diret\u00F3rio Padr\u00E3o\\\u00C1rea de Trabalho\\Demo\\src\\DemoApp\\DemoAppXUnitTest\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "DemoAppXUnitTest\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\alessandro\\OneDrive - Diret\u00F3rio Padr\u00E3o\\\u00C1rea de Trabalho\\Demo\\src\\DemoApp\\DemoAppXUnitTest\\UnitTest1.cs",
+              "RelativeToolTip": "DemoAppXUnitTest\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T21:22:06.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alessandro\\OneDrive - Diret\u00F3rio Padr\u00E3o\\\u00C1rea de Trabalho\\Demo\\src\\DemoApp\\DemoApp\\Program.cs",
+              "RelativeDocumentMoniker": "DemoApp\\Program.cs",
+              "ToolTip": "C:\\Users\\alessandro\\OneDrive - Diret\u00F3rio Padr\u00E3o\\\u00C1rea de Trabalho\\Demo\\src\\DemoApp\\DemoApp\\Program.cs",
+              "RelativeToolTip": "DemoApp\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAD4vxoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T02:47:00.599Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "DemoAppMSTestWebApplicationFactory.cs",
+              "DocumentMoniker": "C:\\Users\\alessandro\\OneDrive - Diret\u00F3rio Padr\u00E3o\\\u00C1rea de Trabalho\\Demo\\tests\\DemoTestApp\\DemoAppMSTestWebApplicationFactory.cs",
+              "RelativeDocumentMoniker": "..\\..\\tests\\DemoTestApp\\DemoAppMSTestWebApplicationFactory.cs",
+              "ToolTip": "C:\\Users\\alessandro\\OneDrive - Diret\u00F3rio Padr\u00E3o\\\u00C1rea de Trabalho\\Demo\\tests\\DemoTestApp\\DemoAppMSTestWebApplicationFactory.cs",
+              "RelativeToolTip": "..\\..\\tests\\DemoTestApp\\DemoAppMSTestWebApplicationFactory.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAEwCsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T02:05:57.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "DemoTestApp.csproj",
-              "DocumentMoniker": "C:\\Users\\alessandro\\OneDrive - Diret\u00F3rio Padr\u00E3o\\\u00C1rea de Trabalho\\Demo\\tests\\DemoTestApp\\DemoTestApp.csproj",
-              "RelativeDocumentMoniker": "..\\..\\tests\\DemoTestApp\\DemoTestApp.csproj",
-              "ToolTip": "C:\\Users\\alessandro\\OneDrive - Diret\u00F3rio Padr\u00E3o\\\u00C1rea de Trabalho\\Demo\\tests\\DemoTestApp\\DemoTestApp.csproj",
-              "RelativeToolTip": "..\\..\\tests\\DemoTestApp\\DemoTestApp.csproj",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\alessandro\\OneDrive - Diret\u00F3rio Padr\u00E3o\\\u00C1rea de Trabalho\\Demo\\tests\\DemoTestApp\\DemoAppMSTest.csproj",
+              "RelativeDocumentMoniker": "..\\..\\tests\\DemoTestApp\\DemoAppMSTest.csproj",
+              "ToolTip": "C:\\Users\\alessandro\\OneDrive - Diret\u00F3rio Padr\u00E3o\\\u00C1rea de Trabalho\\Demo\\tests\\DemoTestApp\\DemoAppMSTest.csproj",
+              "RelativeToolTip": "..\\..\\tests\\DemoTestApp\\DemoAppMSTest.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2025-12-05T18:03:53.064Z",
               "EditorCaption": ""
@@ -51,14 +134,14 @@
               "RelativeDocumentMoniker": "..\\..\\tests\\DemoTestApp\\Test1.cs",
               "ToolTip": "C:\\Users\\alessandro\\OneDrive - Diret\u00F3rio Padr\u00E3o\\\u00C1rea de Trabalho\\Demo\\tests\\DemoTestApp\\Test1.cs",
               "RelativeToolTip": "..\\..\\tests\\DemoTestApp\\Test1.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAIAwwBUAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-05T18:00:57.046Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "Home.razor",
               "DocumentMoniker": "C:\\Users\\alessandro\\OneDrive - Diret\u00F3rio Padr\u00E3o\\\u00C1rea de Trabalho\\Demo\\src\\DemoApp\\DemoApp\\Components\\Pages\\Home.razor",
               "RelativeDocumentMoniker": "DemoApp\\Components\\Pages\\Home.razor",
@@ -70,7 +153,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\alessandro\\OneDrive - Diret\u00F3rio Padr\u00E3o\\\u00C1rea de Trabalho\\Demo\\src\\DemoApp\\DemoApp\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "DemoApp\\Properties\\launchSettings.json",
@@ -79,6 +162,20 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-12-05T16:00:51.208Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 111,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             }
           ]
         }

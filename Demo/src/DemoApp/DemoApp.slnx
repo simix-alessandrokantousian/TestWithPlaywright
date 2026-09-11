@@ -1,4 +1,5 @@
 <Solution>
-  <Project Path="../../tests/DemoTestApp/DemoTestApp.csproj" Id="9fc3dfe5-10c3-41e0-9757-5c57db86a7e9" />
+  <Project Path="../../tests/DemoTestApp/DemoAppMSTest.csproj" Id="9fc3dfe5-10c3-41e0-9757-5c57db86a7e9" />
   <Project Path="DemoApp/DemoApp.csproj" />
+  <Project Path="DemoAppXUnitTest/DemoAppXUnitTest.csproj" Id="b157441f-739d-4b60-9af0-4b1fe6724237" />
 </Solution>
